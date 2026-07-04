@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vault_primary">#6C4FE0</color>
+    <color name="vault_primary_dark">#4B32B0</color>
+    <color name="vault_background">#F5F3FF</color>
+    <color name="white">#FFFFFF</color>
+</resources>

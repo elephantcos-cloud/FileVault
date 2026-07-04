@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ফাইল ভল্ট</string>
+    <string name="lock_file">🔒 ফাইল লক করুন</string>
+    <string name="unlock_file">🔓 ফাইল আনলক করুন</string>
+    <string name="password_hint">পাসওয়ার্ড লিখুন</string>
+    <string name="confirm">নিশ্চিত করুন</string>
+    <string name="cancel">বাতিল</string>
+    <string name="password_empty">পাসওয়ার্ড খালি রাখা যাবে না</string>
+    <string name="lock_success">✅ ফাইল লক হয়েছে:\n%1$s</string>
+    <string name="lock_failed">❌ লক করতে ব্যর্থ: %1$s</string>
+    <string name="unlock_success">✅ ফাইল আনলক হয়েছে:\n%1$s</string>
+    <string name="unlock_failed">❌ আনলক করতে ব্যর্থ: %1$s</string>
+    <string name="wrong_password">❌ ভুল পাসওয়ার্ড! ফাইল আনলক করা সম্ভব হয়নি।</string>
+    <string name="invalid_format">⚠️ এই ফাইলটি এই অ্যাপ দিয়ে লক করা নয়।</string>
+    <string name="select_file_hint">লক অথবা আনলক করতে একটি ফাইল সিলেক্ট করুন</string>
+</resources>
